@@ -35,6 +35,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 <style id="batch8-visual-fit">main .service-close{margin:clamp(1.5rem,4vw,3rem) auto;width:min(65rem,calc(100% - 3rem));box-sizing:border-box;padding:clamp(1rem,3vw,1.5rem);background:#edf0f7;color:#1f2944;border:1px solid #c3cde1;border-radius:.65rem}main .service-close p{margin:0 0 .85rem}main .service-close a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem 1rem;box-sizing:border-box;border-radius:.4rem;font-weight:750;color:#fff;background:#2f3f68;text-decoration:none}@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Walnut, CA &amp; the San Gabriel Valley</div><div>Open 24/7 · <b>(321) 463-9332</b></div></div></div>
@@ -82,15 +87,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="wrap"><div class="page-banner"><img alt="Gas Line Repair &amp; Installation in Walnut, CA" height="1067" loading="lazy" src="/images/svc-gas-line.jpg" width="1600"/></div></div>
 <main id="main">
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-a0" aria-labelledby="leadsmart-intake-a0-title">
 <h2 id="leadsmart-intake-a0-title">Gas line installation, repair and appliance connections</h2>
 <p>For planned gas plumbing, call about gas line installation, repair, replacement or professional leak detection. Say if the new connection is for a stove, dryer, outdoor grill, fireplace, pool heater or generator. If you smell gas or suspect an active leak, leave immediately and call your gas utility or emergency services from a safe location. Do not call to schedule plumbing work from inside.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Planning gas-line work?</strong><p class="body-dispatch-text">Tell us whether this is a new connection, relocation or other planned work.</p></div><a class="body-dispatch-call" href="tel:+13214639332">Call (321) 463-9332</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <p>Gas line work covers everything from running a new line for an outdoor grill or fire feature to
 repairing a line that's failed a pressure test. In Walnut, CA, gas line installation and
